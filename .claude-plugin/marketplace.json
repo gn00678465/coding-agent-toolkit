@@ -25,13 +25,13 @@
     },
     {
       "name": "impeccable",
-      "version": "4.11.1",
+      "version": "4.12.0",
       "category": "design",
       "source": {
         "source": "url",
         "url": "https://github.com/pbakaus/impeccable",
-        "ref": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
-        "sha": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "ref": "e8bb44356318379e054dc61c46b1340060945d4f",
+        "sha": "e8bb44356318379e054dc61c46b1340060945d4f",
         "tag_pattern": "skill-v{version}"
       }
     },
