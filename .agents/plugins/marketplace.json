@@ -36,8 +36,8 @@
       "source": {
         "source": "url",
         "url": "pbakaus/impeccable",
-        "ref": "e8bb44356318379e054dc61c46b1340060945d4f",
-        "sha": "e8bb44356318379e054dc61c46b1340060945d4f",
+        "ref": "4192acd317acc338a5e2a931eec6ba483af81698",
+        "sha": "4192acd317acc338a5e2a931eec6ba483af81698",
         "tag_pattern": "skill-v{version}"
       },
       "policy": {
@@ -113,8 +113,8 @@
         "source": "git-subdir",
         "url": "tt-a1i/archify",
         "path": "archify",
-        "ref": "a0199aab7bc1e87821c286f9b297afb8f98894ec",
-        "sha": "a0199aab7bc1e87821c286f9b297afb8f98894ec",
+        "ref": "2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d",
+        "sha": "2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d",
         "tag_pattern": "v{version}"
       },
       "policy": {
@@ -144,8 +144,8 @@
         "source": "git-subdir",
         "url": "cursor/plugins",
         "path": "pstack",
-        "ref": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-        "sha": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+        "ref": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+        "sha": "eb55343ae3a4756eb49fee9367d1e870992414b4",
         "tag_pattern": "v{version}"
       },
       "policy": {
