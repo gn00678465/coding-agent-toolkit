@@ -51,8 +51,8 @@ marketplace:
       category: Productivity
     - name: impeccable
       source: https://github.com/pbakaus/impeccable.git
-      ref: 4192acd317acc338a5e2a931eec6ba483af81698
-      version: 4.12.1
+      ref: ffa209d130a8f7dd46f63b461d26c7d3f0a32911
+      version: 4.13.0
       tag_pattern: skill-v{version}
       category: design
     - name: taste-skill
@@ -75,8 +75,8 @@ marketplace:
       category: Productivity
     - name: archify
       source: https://github.com/tt-a1i/archify.git
-      ref: 2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d
-      version: 3.3.3
+      ref: 0bca221f87be336615c56f1e93dcb16a038e5ec7
+      version: 3.3.4
       subdir: archify
       category: Productivity
     - name: open-steps

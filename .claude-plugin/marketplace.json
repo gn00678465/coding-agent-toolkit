@@ -25,13 +25,13 @@
     },
     {
       "name": "impeccable",
-      "version": "4.12.1",
+      "version": "4.13.0",
       "category": "design",
       "source": {
         "source": "url",
         "url": "https://github.com/pbakaus/impeccable",
-        "ref": "4192acd317acc338a5e2a931eec6ba483af81698",
-        "sha": "4192acd317acc338a5e2a931eec6ba483af81698",
+        "ref": "ffa209d130a8f7dd46f63b461d26c7d3f0a32911",
+        "sha": "ffa209d130a8f7dd46f63b461d26c7d3f0a32911",
         "tag_pattern": "skill-v{version}"
       }
     },
@@ -83,14 +83,14 @@
     },
     {
       "name": "archify",
-      "version": "3.3.3",
+      "version": "3.3.4",
       "category": "Productivity",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tt-a1i/archify",
         "path": "archify",
-        "ref": "2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d",
-        "sha": "2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d",
+        "ref": "0bca221f87be336615c56f1e93dcb16a038e5ec7",
+        "sha": "0bca221f87be336615c56f1e93dcb16a038e5ec7",
         "tag_pattern": "v{version}"
       }
     },
