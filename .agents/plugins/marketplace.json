@@ -36,8 +36,8 @@
       "source": {
         "source": "url",
         "url": "pbakaus/impeccable",
-        "ref": "ffa209d130a8f7dd46f63b461d26c7d3f0a32911",
-        "sha": "ffa209d130a8f7dd46f63b461d26c7d3f0a32911",
+        "ref": "1fa36c1d1b478d7bb3bc8ec51c9a5e94ce2e7b61",
+        "sha": "1fa36c1d1b478d7bb3bc8ec51c9a5e94ce2e7b61",
         "tag_pattern": "skill-v{version}"
       },
       "policy": {
@@ -66,8 +66,8 @@
       "source": {
         "source": "url",
         "url": "oil-oil/beautify-github-readme",
-        "ref": "fcdb950f81a9ffa0c2bb47c42ae1636c8bdd92bb",
-        "sha": "fcdb950f81a9ffa0c2bb47c42ae1636c8bdd92bb",
+        "ref": "44492582b4ef6ce050c285bd58bef64a20a67945",
+        "sha": "44492582b4ef6ce050c285bd58bef64a20a67945",
         "tag_pattern": "v{version}"
       },
       "policy": {
