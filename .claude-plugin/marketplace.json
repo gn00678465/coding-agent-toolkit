@@ -25,13 +25,13 @@
     },
     {
       "name": "impeccable",
-      "version": "4.13.1",
+      "version": "4.13.2",
       "category": "design",
       "source": {
         "source": "url",
         "url": "https://github.com/pbakaus/impeccable",
-        "ref": "1fa36c1d1b478d7bb3bc8ec51c9a5e94ce2e7b61",
-        "sha": "1fa36c1d1b478d7bb3bc8ec51c9a5e94ce2e7b61",
+        "ref": "179c3919db60d1b097268e241c96cd198698a929",
+        "sha": "179c3919db60d1b097268e241c96cd198698a929",
         "tag_pattern": "skill-v{version}"
       }
     },
@@ -52,8 +52,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/oil-oil/beautify-github-readme",
-        "ref": "44492582b4ef6ce050c285bd58bef64a20a67945",
-        "sha": "44492582b4ef6ce050c285bd58bef64a20a67945",
+        "ref": "ef7d9daf876d7abe70857e5ca26ca8b111550845",
+        "sha": "ef7d9daf876d7abe70857e5ca26ca8b111550845",
         "tag_pattern": "v{version}"
       }
     },
@@ -113,8 +113,8 @@
         "source": "git-subdir",
         "url": "https://github.com/cursor/plugins",
         "path": "pstack",
-        "ref": "eb55343ae3a4756eb49fee9367d1e870992414b4",
-        "sha": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+        "ref": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+        "sha": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
         "tag_pattern": "v{version}"
       }
     }
