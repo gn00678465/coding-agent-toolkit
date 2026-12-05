@@ -51,8 +51,8 @@ marketplace:
       category: Productivity
     - name: impeccable
       source: https://github.com/pbakaus/impeccable.git
-      ref: 1fa36c1d1b478d7bb3bc8ec51c9a5e94ce2e7b61
-      version: 4.13.1
+      ref: 179c3919db60d1b097268e241c96cd198698a929
+      version: 4.13.2
       tag_pattern: skill-v{version}
       category: design
     - name: taste-skill
@@ -61,7 +61,7 @@ marketplace:
       category: design
     - name: beautify-github-readme
       source: https://github.com/oil-oil/beautify-github-readme.git
-      ref: 44492582b4ef6ce050c285bd58bef64a20a67945
+      ref: ef7d9daf876d7abe70857e5ca26ca8b111550845
       category: design
     - name: show-me
       source: https://github.com/humanlayer/skills.git
@@ -86,6 +86,6 @@ marketplace:
       category: Productivity
     - name: pstack
       source: https://github.com/cursor/plugins.git
-      ref: eb55343ae3a4756eb49fee9367d1e870992414b4
+      ref: ab87fbc2134ca71833bfb23e44ac4cb398960053
       subdir: pstack
       category: Productivity
