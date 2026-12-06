@@ -83,14 +83,14 @@
     },
     {
       "name": "archify",
-      "version": "3.3.4",
+      "version": "3.3.5",
       "category": "Productivity",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tt-a1i/archify",
         "path": "archify",
-        "ref": "0bca221f87be336615c56f1e93dcb16a038e5ec7",
-        "sha": "0bca221f87be336615c56f1e93dcb16a038e5ec7",
+        "ref": "9045d28304f325409b5170198633bb653fc203b9",
+        "sha": "9045d28304f325409b5170198633bb653fc203b9",
         "tag_pattern": "v{version}"
       }
     },
