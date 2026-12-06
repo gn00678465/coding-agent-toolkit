@@ -75,8 +75,8 @@ marketplace:
       category: Productivity
     - name: archify
       source: https://github.com/tt-a1i/archify.git
-      ref: 0bca221f87be336615c56f1e93dcb16a038e5ec7
-      version: 3.3.4
+      ref: 9045d28304f325409b5170198633bb653fc203b9
+      version: 3.3.5
       subdir: archify
       category: Productivity
     - name: open-steps
