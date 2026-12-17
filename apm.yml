@@ -57,11 +57,11 @@ marketplace:
       category: design
     - name: taste-skill
       source: https://github.com/Leonxlnx/taste-skill.git
-      ref: 952435f63acece7d2fcb4b4d3c1786c1c43603e0
+      ref: 2a5ed1cf89d144986f75794cc09b2973c0d1727d
       category: design
     - name: beautify-github-readme
       source: https://github.com/oil-oil/beautify-github-readme.git
-      ref: ef7d9daf876d7abe70857e5ca26ca8b111550845
+      ref: dbd18b6070ccbed50cd4d9d31fc051f6b4641a65
       category: design
     - name: show-me
       source: https://github.com/humanlayer/skills.git
