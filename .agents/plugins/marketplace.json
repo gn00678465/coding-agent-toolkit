@@ -51,8 +51,8 @@
       "source": {
         "source": "url",
         "url": "Leonxlnx/taste-skill",
-        "ref": "2a5ed1cf89d144986f75794cc09b2973c0d1727d",
-        "sha": "2a5ed1cf89d144986f75794cc09b2973c0d1727d",
+        "ref": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+        "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
         "tag_pattern": "v{version}"
       },
       "policy": {
@@ -113,8 +113,8 @@
         "source": "git-subdir",
         "url": "tt-a1i/archify",
         "path": "archify",
-        "ref": "9045d28304f325409b5170198633bb653fc203b9",
-        "sha": "9045d28304f325409b5170198633bb653fc203b9",
+        "ref": "50e924bcff4a9c89feb831b3ba94539e9cd84f72",
+        "sha": "50e924bcff4a9c89feb831b3ba94539e9cd84f72",
         "tag_pattern": "v{version}"
       },
       "policy": {
