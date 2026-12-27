@@ -113,8 +113,8 @@
         "source": "git-subdir",
         "url": "tt-a1i/archify",
         "path": "archify",
-        "ref": "50e924bcff4a9c89feb831b3ba94539e9cd84f72",
-        "sha": "50e924bcff4a9c89feb831b3ba94539e9cd84f72",
+        "ref": "e34325a0509413d9e69b4c7a51ad7d79e6f28ab8",
+        "sha": "e34325a0509413d9e69b4c7a51ad7d79e6f28ab8",
         "tag_pattern": "v{version}"
       },
       "policy": {
