@@ -51,8 +51,8 @@ marketplace:
       category: Productivity
     - name: impeccable
       source: https://github.com/pbakaus/impeccable.git
-      ref: 2160106898cabc7f9ba307d0dc02f1facd055cd2
-      version: 4.13.21
+      ref: 0e1a11e3f501388468b5d9949534f95a45dbb554
+      version: 4.13.22
       tag_pattern: skill-v{version}
       category: design
     - name: taste-skill
