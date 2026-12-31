@@ -36,8 +36,8 @@
       "source": {
         "source": "url",
         "url": "pbakaus/impeccable",
-        "ref": "0e1a11e3f501388468b5d9949534f95a45dbb554",
-        "sha": "0e1a11e3f501388468b5d9949534f95a45dbb554",
+        "ref": "37401fe01e8af5734bf6d8707a59c08f4ee0f909",
+        "sha": "37401fe01e8af5734bf6d8707a59c08f4ee0f909",
         "tag_pattern": "skill-v{version}"
       },
       "policy": {
